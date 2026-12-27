@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1e8fa"/><stop offset="1" stop-color="#dbd0ee"/></linearGradient><linearGradient id="sun" x2="1" y2="1"><stop stop-color="#ffca99"/><stop offset="1" stop-color="#ed8f8e"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#bg)"/><circle cx="739" cy="184" r="181" fill="#f7d8c9" opacity=".63"/>
+  <text x="72" y="67" fill="#745f83" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">SUNDAY STUDIO · MOVE AT YOUR OWN PACE</text>
+  <text x="72" y="161" fill="#453954" font-family="Georgia,serif" font-size="58" font-weight="700">Find your</text><text x="72" y="221" fill="#453954" font-family="Georgia,serif" font-size="58" font-weight="700">own rhythm.</text><text x="76" y="258" fill="#81758c" font-family="Arial,sans-serif" font-size="13">Wellness, without the rush.</text>
+  <rect x="76" y="284" width="134" height="42" rx="21" fill="#59456d"/><text x="100" y="310" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700">TAKE A BREATH  →</text>
+  <path d="M543 397c-29-47-19-145 39-190 51-38 119-13 128 43 10 70-67 88-56 147" fill="none" stroke="#7d688c" stroke-width="11" stroke-linecap="round"/>
+  <circle cx="645" cy="192" r="89" fill="url(#sun)"/><path d="M614 214c19-20 51-20 67 0m-58 20c14 10 33 10 47 0" fill="none" stroke="#9e5e66" stroke-width="5" stroke-linecap="round"/>
+  <path d="M564 429c8-61 30-92 65-110 39 15 64 50 71 110z" fill="#7a6593"/><path d="M563 430c-46-48-82-47-118-32 12 37 49 63 107 69m159-57c45-47 81-46 117-30-12 37-48 62-106 68" fill="#90aa91"/>
+  <ellipse cx="647" cy="458" rx="175" ry="18" fill="#9383a0" opacity=".18"/><circle cx="802" cy="99" r="5" fill="#c487a7"/><path d="m814 124 6 10 11 2-8 8 2 11-11-5-10 5 2-11-8-8 11-2z" fill="#fff2cb"/><text x="74" y="493" fill="#82738c" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">BREATHE IN · LET GO · BEGIN AGAIN</text>
+</svg>

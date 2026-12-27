@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#ffefe2"/><stop offset="1" stop-color="#f8d8c8"/></linearGradient><linearGradient id="vase" x2=".8" y2="1"><stop stop-color="#f29e73"/><stop offset="1" stop-color="#d87562"/></linearGradient></defs>
+  <rect width="900" height="560" fill="url(#bg)"/><circle cx="138" cy="111" r="100" fill="#ffe4ae"/><circle cx="790" cy="441" r="128" fill="#f1b6a2" opacity=".58"/>
+  <text x="70" y="84" fill="#9b6551" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="3">OBJECTS FOR AN EVERYDAY KIND OF MAGIC</text>
+  <text x="70" y="173" fill="#49382f" font-family="Georgia,serif" font-size="67" font-weight="700">good things.</text><text x="74" y="205" fill="#8e7463" font-family="Arial,sans-serif" font-size="13">Small joys, made to stay.</text>
+  <rect x="72" y="231" width="124" height="38" rx="19" fill="#644d42"/><text x="95" y="255" fill="#fff" font-family="Arial,sans-serif" font-size="11" font-weight="700">MEET THE MAKERS  →</text>
+  <path d="M514 110c32-72 74-49 57 9 44-53 83-18 31 24 65-20 79 25 12 38 59 20 46 62-18 37 34 49-9 74-43 20 0 65-50 67-51 0-32 58-78 35-48-18-60 12-70-34-4-42-67-18-48-63 7-42-53-40-26-77 24-29-30-63 11-83 45-40 7-68 58-66 64 3 37-54 74-30 37 27 62-13 70 31 6 46" fill="#6c8d60"/>
+  <path d="M567 198c-1-88 12-123 36-161M595 186c25-55 56-75 87-89M554 204c-42-51-73-67-107-68M611 183c43-34 75-43 112-40" fill="none" stroke="#54754d" stroke-width="8" stroke-linecap="round"/>
+  <path d="M503 324c0-38 17-70 61-70s62 32 62 70l19 131H484z" fill="url(#vase)"/><path d="M520 287c24-22 60-22 88 0" fill="none" stroke="#f8c5a5" stroke-width="5"/>
+  <ellipse cx="559" cy="455" rx="118" ry="17" fill="#bd8269" opacity=".24"/>
+  <rect x="695" y="264" width="120" height="161" rx="12" fill="#d9a774" transform="rotate(8 695 264)"/><rect x="713" y="277" width="120" height="161" rx="12" fill="#f7e7c7" transform="rotate(8 713 277)"/><text x="738" y="331" fill="#806550" font-family="Georgia,serif" font-size="15" font-weight="700" transform="rotate(8 738 331)">good</text><text x="738" y="352" fill="#806550" font-family="Georgia,serif" font-size="15" font-weight="700" transform="rotate(8 738 352)">things</text><circle cx="776" cy="384" r="12" fill="#e69a72"/>
+  <text x="70" y="501" fill="#9b7867" font-family="Arial,sans-serif" font-size="10" letter-spacing="1.5">HOME GOODS · KINDLY MADE · ALWAYS USEFUL</text>
+</svg>
