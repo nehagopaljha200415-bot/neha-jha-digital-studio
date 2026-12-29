@@ -24,7 +24,10 @@ if (menuToggle && primaryNavigation) {
   });
 
   primaryNavigation.addEventListener("click", (event) => {
-    if (event.target instanceof Element && event.target.closest("a")) closeNavigation();
+    if (event.target instanceof Element && event.target.closest("a")) {
+      closeNavigation();
+      window.setTimeout(() => menuToggle.focus(), 0);
+    }
   });
 
   document.addEventListener("keydown", (event) => {
@@ -41,6 +44,7 @@ if (menuToggle && primaryNavigation) {
 
 const revealElements = document.querySelectorAll(".reveal");
 if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js-enabled");
   const revealObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
